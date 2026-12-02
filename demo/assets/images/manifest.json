@@ -1,0 +1,1237 @@
+[
+  {
+    "source": "hero/zoshua-colah-wood-texture-UhSCrH3p4Go.jpg",
+    "original": {
+      "width": 3000,
+      "height": 4000
+    },
+    "variants": [
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uhscrh3p4go-f77bedbbbc-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 49218,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uhscrh3p4go-f77bedbbbc-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 22084,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uhscrh3p4go-f77bedbbbc-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 142086,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uhscrh3p4go-f77bedbbbc-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 65726,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uhscrh3p4go-f77bedbbbc-1600.webp",
+        "width": 1600,
+        "height": 2133,
+        "bytes": 352766,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uhscrh3p4go-f77bedbbbc-1600.avif",
+        "width": 1600,
+        "height": 2133,
+        "bytes": 136353,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uhscrh3p4go-f77bedbbbc-2400.webp",
+        "width": 2400,
+        "height": 3200,
+        "bytes": 778576,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uhscrh3p4go-f77bedbbbc-2400.avif",
+        "width": 2400,
+        "height": 3200,
+        "bytes": 229974,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/france/Ornate Wooden Doorway and Oak Shelves.png",
+    "original": {
+      "width": 1086,
+      "height": 1448
+    },
+    "variants": [
+      {
+        "src": "assets/images/ornate-wooden-doorway-and-oak-shelves-2f1060eb02-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 18412,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/ornate-wooden-doorway-and-oak-shelves-2f1060eb02-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 11350,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/ornate-wooden-doorway-and-oak-shelves-2f1060eb02-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 78306,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/ornate-wooden-doorway-and-oak-shelves-2f1060eb02-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 43929,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/ornate-wooden-doorway-and-oak-shelves-2f1060eb02-1600.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 98458,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/ornate-wooden-doorway-and-oak-shelves-2f1060eb02-1600.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 56567,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/ornate-wooden-doorway-and-oak-shelves-2f1060eb02-2400.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 98458,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/ornate-wooden-doorway-and-oak-shelves-2f1060eb02-2400.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 56567,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/france/Restored Arched Entrance Courtyard.png",
+    "original": {
+      "width": 1448,
+      "height": 1086
+    },
+    "variants": [
+      {
+        "src": "assets/images/restored-arched-entrance-courtyard-60b7088f6c-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 39102,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/restored-arched-entrance-courtyard-60b7088f6c-480.avif",
+        "width": 480,
+        "height": 360,
+        "bytes": 18463,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/restored-arched-entrance-courtyard-60b7088f6c-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 149248,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/restored-arched-entrance-courtyard-60b7088f6c-960.avif",
+        "width": 960,
+        "height": 720,
+        "bytes": 70366,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/restored-arched-entrance-courtyard-60b7088f6c-1600.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 299600,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/restored-arched-entrance-courtyard-60b7088f6c-1600.avif",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 138606,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/restored-arched-entrance-courtyard-60b7088f6c-2400.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 299600,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/restored-arched-entrance-courtyard-60b7088f6c-2400.avif",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 138606,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/france/Rustic French Doors in Renovation.png",
+    "original": {
+      "width": 1086,
+      "height": 1448
+    },
+    "variants": [
+      {
+        "src": "assets/images/rustic-french-doors-in-renovation-35afdeff06-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 34492,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/rustic-french-doors-in-renovation-35afdeff06-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 16566,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/rustic-french-doors-in-renovation-35afdeff06-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 142676,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/rustic-french-doors-in-renovation-35afdeff06-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 65294,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/rustic-french-doors-in-renovation-35afdeff06-1600.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 185754,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/rustic-french-doors-in-renovation-35afdeff06-1600.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 87088,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/rustic-french-doors-in-renovation-35afdeff06-2400.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 185754,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/rustic-french-doors-in-renovation-35afdeff06-2400.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 87088,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/france/Symmetrical Ivory Doorway and Built-Ins.png",
+    "original": {
+      "width": 1087,
+      "height": 1447
+    },
+    "variants": [
+      {
+        "src": "assets/images/symmetrical-ivory-doorway-and-built-ins-5b5fbf3aea-480.webp",
+        "width": 480,
+        "height": 639,
+        "bytes": 14226,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/symmetrical-ivory-doorway-and-built-ins-5b5fbf3aea-480.avif",
+        "width": 480,
+        "height": 639,
+        "bytes": 9328,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/symmetrical-ivory-doorway-and-built-ins-5b5fbf3aea-960.webp",
+        "width": 960,
+        "height": 1278,
+        "bytes": 43282,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/symmetrical-ivory-doorway-and-built-ins-5b5fbf3aea-960.avif",
+        "width": 960,
+        "height": 1278,
+        "bytes": 26751,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/symmetrical-ivory-doorway-and-built-ins-5b5fbf3aea-1600.webp",
+        "width": 1087,
+        "height": 1447,
+        "bytes": 51334,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/symmetrical-ivory-doorway-and-built-ins-5b5fbf3aea-1600.avif",
+        "width": 1087,
+        "height": 1447,
+        "bytes": 32303,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/symmetrical-ivory-doorway-and-built-ins-5b5fbf3aea-2400.webp",
+        "width": 1087,
+        "height": 1447,
+        "bytes": 51334,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/symmetrical-ivory-doorway-and-built-ins-5b5fbf3aea-2400.avif",
+        "width": 1087,
+        "height": 1447,
+        "bytes": 32303,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/france/Symmetrical Stone-Trimmed Courtyard Facade.png",
+    "original": {
+      "width": 1086,
+      "height": 1448
+    },
+    "variants": [
+      {
+        "src": "assets/images/symmetrical-stone-trimmed-courtyard-facade-754d89900f-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 59590,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/symmetrical-stone-trimmed-courtyard-facade-754d89900f-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 27552,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/symmetrical-stone-trimmed-courtyard-facade-754d89900f-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 218938,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/symmetrical-stone-trimmed-courtyard-facade-754d89900f-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 99458,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/symmetrical-stone-trimmed-courtyard-facade-754d89900f-1600.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 275550,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/symmetrical-stone-trimmed-courtyard-facade-754d89900f-1600.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 123409,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/symmetrical-stone-trimmed-courtyard-facade-754d89900f-2400.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 275550,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/symmetrical-stone-trimmed-courtyard-facade-754d89900f-2400.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 123409,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/france/Šiaurės Prancuzija.png",
+    "original": {
+      "width": 1086,
+      "height": 1448
+    },
+    "variants": [
+      {
+        "src": "assets/images/s-iaure-s-prancuzija-f9da41d072-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 23310,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/s-iaure-s-prancuzija-f9da41d072-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 11933,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/s-iaure-s-prancuzija-f9da41d072-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 83350,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/s-iaure-s-prancuzija-f9da41d072-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 40428,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/s-iaure-s-prancuzija-f9da41d072-1600.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 106246,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/s-iaure-s-prancuzija-f9da41d072-1600.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 51302,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/s-iaure-s-prancuzija-f9da41d072-2400.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 106246,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/s-iaure-s-prancuzija-f9da41d072-2400.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 51302,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/germany/Classic White Door in Neutral Hallway.png",
+    "original": {
+      "width": 1086,
+      "height": 1448
+    },
+    "variants": [
+      {
+        "src": "assets/images/classic-white-door-in-neutral-hallway-10ac0088bf-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 9108,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/classic-white-door-in-neutral-hallway-10ac0088bf-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 6391,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/classic-white-door-in-neutral-hallway-10ac0088bf-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 29672,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/classic-white-door-in-neutral-hallway-10ac0088bf-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 17499,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/classic-white-door-in-neutral-hallway-10ac0088bf-1600.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 36910,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/classic-white-door-in-neutral-hallway-10ac0088bf-1600.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 22502,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/classic-white-door-in-neutral-hallway-10ac0088bf-2400.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 36910,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/classic-white-door-in-neutral-hallway-10ac0088bf-2400.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 22502,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/germany/Vokietija(dresdenas).png",
+    "original": {
+      "width": 1448,
+      "height": 1086
+    },
+    "variants": [
+      {
+        "src": "assets/images/vokietija-dresdenas-d8c2c2dbd4-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 11236,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/vokietija-dresdenas-d8c2c2dbd4-480.avif",
+        "width": 480,
+        "height": 360,
+        "bytes": 7400,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/vokietija-dresdenas-d8c2c2dbd4-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 34688,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/vokietija-dresdenas-d8c2c2dbd4-960.avif",
+        "width": 960,
+        "height": 720,
+        "bytes": 21016,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/vokietija-dresdenas-d8c2c2dbd4-1600.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 66300,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/vokietija-dresdenas-d8c2c2dbd4-1600.avif",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 37910,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/vokietija-dresdenas-d8c2c2dbd4-2400.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 66300,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/vokietija-dresdenas-d8c2c2dbd4-2400.avif",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 37910,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/germany/WhatsApp Image 2026-06-08 at 23.13.53.jpeg",
+    "original": {
+      "width": 1530,
+      "height": 2040
+    },
+    "variants": [
+      {
+        "src": "assets/images/whatsapp-image-2026-06-08-at-23-13-53-8cd5a0b167-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 6822,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/whatsapp-image-2026-06-08-at-23-13-53-8cd5a0b167-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 4555,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/whatsapp-image-2026-06-08-at-23-13-53-8cd5a0b167-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 19322,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/whatsapp-image-2026-06-08-at-23-13-53-8cd5a0b167-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 11931,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/whatsapp-image-2026-06-08-at-23-13-53-8cd5a0b167-1600.webp",
+        "width": 1530,
+        "height": 2040,
+        "bytes": 45392,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/whatsapp-image-2026-06-08-at-23-13-53-8cd5a0b167-1600.avif",
+        "width": 1530,
+        "height": 2040,
+        "bytes": 29723,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/whatsapp-image-2026-06-08-at-23-13-53-8cd5a0b167-2400.webp",
+        "width": 1530,
+        "height": 2040,
+        "bytes": 45392,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/whatsapp-image-2026-06-08-at-23-13-53-8cd5a0b167-2400.avif",
+        "width": 1530,
+        "height": 2040,
+        "bytes": 29723,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/lithuania/Finished Creamy White Panel Door Hallway.png",
+    "original": {
+      "width": 1086,
+      "height": 1448
+    },
+    "variants": [
+      {
+        "src": "assets/images/finished-creamy-white-panel-door-hallway-37c761920a-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 8684,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/finished-creamy-white-panel-door-hallway-37c761920a-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 6295,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/finished-creamy-white-panel-door-hallway-37c761920a-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 25640,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/finished-creamy-white-panel-door-hallway-37c761920a-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 17272,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/finished-creamy-white-panel-door-hallway-37c761920a-1600.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 31104,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/finished-creamy-white-panel-door-hallway-37c761920a-1600.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 20189,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/finished-creamy-white-panel-door-hallway-37c761920a-2400.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 31104,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/finished-creamy-white-panel-door-hallway-37c761920a-2400.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 20189,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/lithuania/Floating Ribbed Cabinet and Modern Stove.png",
+    "original": {
+      "width": 1448,
+      "height": 1086
+    },
+    "variants": [
+      {
+        "src": "assets/images/floating-ribbed-cabinet-and-modern-stove-509a302369-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 14094,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/floating-ribbed-cabinet-and-modern-stove-509a302369-480.avif",
+        "width": 480,
+        "height": 360,
+        "bytes": 8311,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/floating-ribbed-cabinet-and-modern-stove-509a302369-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 56676,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/floating-ribbed-cabinet-and-modern-stove-509a302369-960.avif",
+        "width": 960,
+        "height": 720,
+        "bytes": 30650,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/floating-ribbed-cabinet-and-modern-stove-509a302369-1600.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 109542,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/floating-ribbed-cabinet-and-modern-stove-509a302369-1600.avif",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 65841,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/floating-ribbed-cabinet-and-modern-stove-509a302369-2400.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 109542,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/floating-ribbed-cabinet-and-modern-stove-509a302369-2400.avif",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 65841,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/lithuania/Modern Christmas Dining Room.png",
+    "original": {
+      "width": 1086,
+      "height": 1448
+    },
+    "variants": [
+      {
+        "src": "assets/images/modern-christmas-dining-room-b4ad705de3-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 38914,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/modern-christmas-dining-room-b4ad705de3-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 18619,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/modern-christmas-dining-room-b4ad705de3-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 121304,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/modern-christmas-dining-room-b4ad705de3-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 59891,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/modern-christmas-dining-room-b4ad705de3-1600.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 146170,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/modern-christmas-dining-room-b4ad705de3-1600.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 72699,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/modern-christmas-dining-room-b4ad705de3-2400.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 146170,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/modern-christmas-dining-room-b4ad705de3-2400.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 72699,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/lithuania/Modern Wood and Stone Interior.png",
+    "original": {
+      "width": 1448,
+      "height": 1086
+    },
+    "variants": [
+      {
+        "src": "assets/images/modern-wood-and-stone-interior-6e9b2303f5-480.webp",
+        "width": 480,
+        "height": 360,
+        "bytes": 18926,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/modern-wood-and-stone-interior-6e9b2303f5-480.avif",
+        "width": 480,
+        "height": 360,
+        "bytes": 8467,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/modern-wood-and-stone-interior-6e9b2303f5-960.webp",
+        "width": 960,
+        "height": 720,
+        "bytes": 66044,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/modern-wood-and-stone-interior-6e9b2303f5-960.avif",
+        "width": 960,
+        "height": 720,
+        "bytes": 28852,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/modern-wood-and-stone-interior-6e9b2303f5-1600.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 132866,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/modern-wood-and-stone-interior-6e9b2303f5-1600.avif",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 59283,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/modern-wood-and-stone-interior-6e9b2303f5-2400.webp",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 132866,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/modern-wood-and-stone-interior-6e9b2303f5-2400.avif",
+        "width": 1448,
+        "height": 1086,
+        "bytes": 59283,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/lithuania/Sweeping Dark Wood Staircase.png",
+    "original": {
+      "width": 1086,
+      "height": 1448
+    },
+    "variants": [
+      {
+        "src": "assets/images/sweeping-dark-wood-staircase-bfe2caf538-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 19070,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/sweeping-dark-wood-staircase-bfe2caf538-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 11546,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/sweeping-dark-wood-staircase-bfe2caf538-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 69786,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/sweeping-dark-wood-staircase-bfe2caf538-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 39074,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/sweeping-dark-wood-staircase-bfe2caf538-1600.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 87010,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/sweeping-dark-wood-staircase-bfe2caf538-1600.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 49241,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/sweeping-dark-wood-staircase-bfe2caf538-2400.webp",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 87010,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/sweeping-dark-wood-staircase-bfe2caf538-2400.avif",
+        "width": 1086,
+        "height": 1448,
+        "bytes": 49241,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/lithuania/Warm Wood-Slat Hallway with Seamless Door.png",
+    "original": {
+      "width": 1087,
+      "height": 1447
+    },
+    "variants": [
+      {
+        "src": "assets/images/warm-wood-slat-hallway-with-seamless-door-3dc4b6e934-480.webp",
+        "width": 480,
+        "height": 639,
+        "bytes": 23092,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/warm-wood-slat-hallway-with-seamless-door-3dc4b6e934-480.avif",
+        "width": 480,
+        "height": 639,
+        "bytes": 11796,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/warm-wood-slat-hallway-with-seamless-door-3dc4b6e934-960.webp",
+        "width": 960,
+        "height": 1278,
+        "bytes": 73460,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/warm-wood-slat-hallway-with-seamless-door-3dc4b6e934-960.avif",
+        "width": 960,
+        "height": 1278,
+        "bytes": 36553,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/warm-wood-slat-hallway-with-seamless-door-3dc4b6e934-1600.webp",
+        "width": 1087,
+        "height": 1447,
+        "bytes": 89640,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/warm-wood-slat-hallway-with-seamless-door-3dc4b6e934-1600.avif",
+        "width": 1087,
+        "height": 1447,
+        "bytes": 44170,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/warm-wood-slat-hallway-with-seamless-door-3dc4b6e934-2400.webp",
+        "width": 1087,
+        "height": 1447,
+        "bytes": 89640,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/warm-wood-slat-hallway-with-seamless-door-3dc4b6e934-2400.avif",
+        "width": 1087,
+        "height": 1447,
+        "bytes": 44170,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/lithuania/ceiling_leveled_no_other_edits.png",
+    "original": {
+      "width": 1630,
+      "height": 859
+    },
+    "variants": [
+      {
+        "src": "assets/images/ceiling-leveled-no-other-edits-8431fe4bbb-480.webp",
+        "width": 480,
+        "height": 253,
+        "bytes": 15800,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/ceiling-leveled-no-other-edits-8431fe4bbb-480.avif",
+        "width": 480,
+        "height": 253,
+        "bytes": 8301,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/ceiling-leveled-no-other-edits-8431fe4bbb-960.webp",
+        "width": 960,
+        "height": 506,
+        "bytes": 42002,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/ceiling-leveled-no-other-edits-8431fe4bbb-960.avif",
+        "width": 960,
+        "height": 506,
+        "bytes": 23036,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/ceiling-leveled-no-other-edits-8431fe4bbb-1600.webp",
+        "width": 1600,
+        "height": 843,
+        "bytes": 87336,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/ceiling-leveled-no-other-edits-8431fe4bbb-1600.avif",
+        "width": 1600,
+        "height": 843,
+        "bytes": 47708,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/ceiling-leveled-no-other-edits-8431fe4bbb-2400.webp",
+        "width": 1630,
+        "height": 859,
+        "bytes": 88876,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/ceiling-leveled-no-other-edits-8431fe4bbb-2400.avif",
+        "width": 1630,
+        "height": 859,
+        "bytes": 49472,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "hero/zoshua-colah-wood-texture-uploaded-upscaled.jpg",
+    "original": {
+      "width": 6298,
+      "height": 8398
+    },
+    "variants": [
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uploaded-upscaled-8686f728f6-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 50000,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uploaded-upscaled-8686f728f6-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 22128,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uploaded-upscaled-8686f728f6-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 141340,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uploaded-upscaled-8686f728f6-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 65363,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uploaded-upscaled-8686f728f6-1600.webp",
+        "width": 1600,
+        "height": 2134,
+        "bytes": 348408,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uploaded-upscaled-8686f728f6-1600.avif",
+        "width": 1600,
+        "height": 2134,
+        "bytes": 137044,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uploaded-upscaled-8686f728f6-2400.webp",
+        "width": 2400,
+        "height": 3200,
+        "bytes": 830040,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/zoshua-colah-wood-texture-uploaded-upscaled-8686f728f6-2400.avif",
+        "width": 2400,
+        "height": 3200,
+        "bytes": 230487,
+        "format": "avif"
+      }
+    ]
+  },
+  {
+    "source": "projects/lithuania/IMG_7633.JPEG",
+    "original": {
+      "width": 1536,
+      "height": 2048
+    },
+    "variants": [
+      {
+        "src": "assets/images/img-7633-c44a175df3-480.webp",
+        "width": 480,
+        "height": 640,
+        "bytes": 22304,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/img-7633-c44a175df3-480.avif",
+        "width": 480,
+        "height": 640,
+        "bytes": 13219,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/img-7633-c44a175df3-960.webp",
+        "width": 960,
+        "height": 1280,
+        "bytes": 84264,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/img-7633-c44a175df3-960.avif",
+        "width": 960,
+        "height": 1280,
+        "bytes": 50929,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/img-7633-c44a175df3-1600.webp",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 174334,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/img-7633-c44a175df3-1600.avif",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 112443,
+        "format": "avif"
+      },
+      {
+        "src": "assets/images/img-7633-c44a175df3-2400.webp",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 174334,
+        "format": "webp"
+      },
+      {
+        "src": "assets/images/img-7633-c44a175df3-2400.avif",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 112443,
+        "format": "avif"
+      }
+    ]
+  }
+]

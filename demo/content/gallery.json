@@ -1,0 +1,148 @@
+[
+  {
+    "id": "lithuania",
+    "label": {
+      "lt": "Lietuva",
+      "en": "Lithuania"
+    },
+    "photos": [
+      {
+        "source": "projects/lithuania/Sweeping Dark Wood Staircase.png",
+        "alt": {
+          "lt": "Lenkti tamsios medienos laiptai",
+          "en": "Curved dark wood staircase"
+        }
+      },
+      {
+        "source": "projects/lithuania/Warm Wood-Slat Hallway with Seamless Door.png",
+        "alt": {
+          "lt": "Medinėmis juostomis apdailintas koridorius su durimis",
+          "en": "Wood-slat hallway with a door"
+        }
+      },
+      {
+        "source": "projects/lithuania/Floating Ribbed Cabinet and Modern Stove.png",
+        "alt": {
+          "lt": "Pakabinama spintelė su vertikaliai rievėtu fasadu po televizoriumi",
+          "en": "Wall-mounted cabinet with a vertically ribbed front beneath a television"
+        }
+      },
+      {
+        "source": "projects/lithuania/Finished Creamy White Panel Door Hallway.png",
+        "alt": {
+          "lt": "Šviesios durys su apvadais koridoriuje",
+          "en": "Light-coloured door with mouldings in a hallway"
+        }
+      },
+      {
+        "source": "projects/lithuania/ceiling_leveled_no_other_edits.png",
+        "alt": {
+          "lt": "Medinės lubos su sijomis ir medinis turėklas interjere",
+          "en": "Timber ceiling with beams and a wooden balustrade"
+        }
+      },
+      {
+        "source": "projects/lithuania/Modern Wood and Stone Interior.png",
+        "alt": {
+          "lt": "Medžio ir akmens paviršiai interjere",
+          "en": "Wood and stone surfaces in an interior"
+        }
+      },
+      {
+        "source": "projects/lithuania/Modern Christmas Dining Room.png",
+        "alt": {
+          "lt": "Valgomojo interjeras su šventinėmis dekoracijomis",
+          "en": "Dining room with festive decorations"
+        }
+      },
+      {
+        "source": "projects/lithuania/IMG_7633.JPEG",
+        "alt": {
+          "lt": "Medinės durys su ilga aukso spalvos rankena tarp šviesių akmens plokščių",
+          "en": "Wooden door with a long gold-coloured handle between pale stone panels"
+        }
+      }
+    ]
+  },
+  {
+    "id": "germany",
+    "label": {
+      "lt": "Vokietija",
+      "en": "Germany"
+    },
+    "photos": [
+      {
+        "source": "projects/germany/Vokietija(dresdenas).png",
+        "alt": {
+          "lt": "Šviesus holas su baltomis durimis ir laiptais",
+          "en": "Bright hallway with white doors and stairs"
+        }
+      },
+      {
+        "source": "projects/germany/Classic White Door in Neutral Hallway.png",
+        "alt": {
+          "lt": "Baltos vidaus durys su apvadais",
+          "en": "White interior door with mouldings"
+        }
+      },
+      {
+        "source": "projects/germany/WhatsApp Image 2026-06-08 at 23.13.53.jpeg",
+        "alt": {
+          "lt": "Tamsios durys laiptų viršuje",
+          "en": "Dark door at the top of a staircase"
+        }
+      }
+    ]
+  },
+  {
+    "id": "france",
+    "label": {
+      "lt": "Prancūzija",
+      "en": "France"
+    },
+    "photos": [
+      {
+        "source": "projects/france/Symmetrical Ivory Doorway and Built-Ins.png",
+        "alt": {
+          "lt": "Šviesios dvivėrės durys tarp lentynų",
+          "en": "Light-coloured double doors between shelves"
+        }
+      },
+      {
+        "source": "projects/france/Ornate Wooden Doorway and Oak Shelves.png",
+        "alt": {
+          "lt": "Medinės durys su dekoratyvinėmis detalėmis ir lentynomis",
+          "en": "Decorative wooden door with shelving"
+        }
+      },
+      {
+        "source": "projects/france/Restored Arched Entrance Courtyard.png",
+        "alt": {
+          "lt": "Arkinės įėjimo durys kiemo fasade",
+          "en": "Arched entrance doors facing a courtyard"
+        }
+      },
+      {
+        "source": "projects/france/Rustic French Doors in Renovation.png",
+        "alt": {
+          "lt": "Įstiklintos baltos durys su akmens apvadais",
+          "en": "Glazed white doors with a stone surround"
+        }
+      },
+      {
+        "source": "projects/france/Symmetrical Stone-Trimmed Courtyard Facade.png",
+        "alt": {
+          "lt": "Pastato fasadas su arkinėmis durimis ir langais",
+          "en": "Building facade with arched doors and windows"
+        }
+      },
+      {
+        "source": "projects/france/Šiaurės Prancuzija.png",
+        "alt": {
+          "lt": "Arkinis įėjimas baltame pastato fasade",
+          "en": "Arched entrance in a white building facade"
+        }
+      }
+    ]
+  }
+]
